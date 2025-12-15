@@ -1,0 +1,10 @@
+Flask
+scikit-learn
+numpy
+pandas
+matplotlib
+seaborn
+
+
+## go with ##
+# pip install -r requirements.txt
